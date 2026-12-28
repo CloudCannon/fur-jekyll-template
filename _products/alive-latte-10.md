@@ -18,4 +18,8 @@ benefits:
   - Vitamin B12
   - Vitamin E
   - Skin health and vitality
+styles:
+  - name: Black
+    color: '#000000'
+    image: /images/products/coffee/ALIVE.Product1.png
 ---
