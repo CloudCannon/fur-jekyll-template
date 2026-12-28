@@ -21,5 +21,5 @@ benefits:
 styles:
   - name: Black
     color: '#000000'
-    image: /images/products/tiger/black.jpg
+    image: /images/products/coffee/ALIVE.Product1.png
 ---
