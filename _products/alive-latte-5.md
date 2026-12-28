@@ -19,5 +19,7 @@ benefits:
   - Vitamin E
   - Skin health and vitality
 styles:
-    image: /images/products/coffee/ALIVE.Product1.png
+  - name: Black
+    color: '#000000'
+    image: /images/products/tiger/black.jpg
 ---
