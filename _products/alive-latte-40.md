@@ -1,5 +1,5 @@
 ---
-name: ALIVE Latte 5 Pack
+name: ALIVE Latte Multi-Box (40-Pack)
 description_markdown: >-
   Arabica coffee with non-dairy creamer made with coconut oil. Our latte is filled with anti-aging nutrients such as collagen peptides and energy vitamins.     Our latte coffee brand is smooth and easy on the stomach. No milk derivatives.
 
@@ -7,8 +7,8 @@ description_markdown: >-
 
   Coffee with Benefits.
 brand: Latte
-price: '20.00'
-sku: 5-pack
+price: '40.00'
+sku: 40-pack
 stock: 5
 benefits:
   - Non-dairy
