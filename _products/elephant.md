@@ -1,26 +1,21 @@
 ---
-name: Bumble the Elephant
+name: ALIVE Latte 10-Pack
 description_markdown: >-
-  Bumble the humble elephant is your shining star. He will always remember who
-  you are and why you are here.
+  Arabica coffee with non-dairy creamer made with coconut oil. Our latte is filled with anti-aging nutrients such as collagen peptides and energy vitamins.     Our latte coffee brand is smooth and easy on the stomach. No milk derivatives.
 
 
 
-  Slim Fit, 5oz 100% Cotton T-Shirt.
-garment_type:
-price: '9.00'
-sku: elephant
+  Coffee with Benefits.
+brand: Latte
+price: '30.00'
+sku: 10-pack
 stock: 10
-sizes:
-  - Small
-  - Medium
-  - Large
-  - XL
-styles:
-  - name: Cream
-    color: '#dfd3c2'
-    image: /images/products/elephant/cream.jpg
-  - name: Green
-    color: '#67aa79'
-    image: /images/products/elephant/green.jpg
+benefits:
+  - Non-dairy
+  - Collagen Peptides
+  - Ginseng
+  - Vitamin A
+  - Vitamin B12
+  - Vitamin E
+  - Skin health and vitality
 ---
