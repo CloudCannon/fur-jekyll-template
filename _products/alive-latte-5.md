@@ -6,7 +6,7 @@ description_markdown: >-
 
 
   Coffee with Benefits.
-garment_type:
+brand: Latte
 price: '20.00'
 sku: 5-pack
 stock: 5
